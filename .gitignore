@@ -177,3 +177,13 @@ pyrightconfig.json
 
 # Default output directory
 backtests/
+
+# Default input directory
+example/
+
+#Other miscellaneous files
+prosperity3bt/
+git_show.txt
+recovery.py
+status.txt
+
